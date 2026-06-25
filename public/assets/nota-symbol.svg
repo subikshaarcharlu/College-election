@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 683" role="img" aria-labelledby="title desc">
+  <title id="title">None of the Above (NOTA)</title>
+  <desc id="desc">A crossed candidate list representing None of the Above.</desc>
+  <rect width="512" height="683" rx="32" fill="#fff"/>
+  <g fill="none" stroke="#111" stroke-width="28" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="54" y="72" width="404" height="539" rx="18"/>
+    <path d="M112 165h58M112 269h58M112 373h58M112 477h58"/>
+    <path d="M215 165h170M215 269h170M215 373h170M215 477h170"/>
+    <path d="M82 104L430 579M430 104L82 579" stroke-width="38"/>
+  </g>
+</svg>

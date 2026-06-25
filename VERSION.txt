@@ -1,0 +1,7 @@
+Sankara College Election System
+Release: v13.0 FINAL - V10 Reliable Core
+Application version: 1.13.0
+Platform: Windows 10/11
+Database: Local SQLite WAL
+Minimum verified voting booths: 8
+Release verification date: 24 June 2026

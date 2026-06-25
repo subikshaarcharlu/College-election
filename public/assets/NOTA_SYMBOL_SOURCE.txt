@@ -1,0 +1,6 @@
+NOTA symbol asset
+
+This local vector follows the official Indian NOTA visual concept: a candidate list crossed out to indicate “None of the Above”.
+Reference: Election Commission of India / National Institute of Design NOTA symbol guidance.
+Public reference page: https://en.wikipedia.org/wiki/File:NOTA_Option_Logo_3x4.svg
+The included SVG is a clean local redraw using simple geometry so the election application has no internet dependency.

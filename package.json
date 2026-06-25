@@ -1,0 +1,18 @@
+{
+  "name": "sankara-election-production-command-centre",
+  "version": "1.13.0",
+  "private": true,
+  "description": "Sankara College multi-booth election system built on the reliable v10 core with NOTA, start-voting workflow, enhanced reports and certificates",
+  "main": "server.js",
+  "scripts": {
+    "setup": "node setup.js",
+    "start": "node server.js",
+    "test:8booth": "node tools/eight-booth-test.js --ballots=100",
+    "test:5000": "node tools/eight-booth-test.js --ballots=5000",
+    "test:recovery": "node tools/recovery-backup-test.js",
+    "test:preflight": "node tools/pre-election-check.js"
+  },
+  "engines": {
+    "node": ">=22 <25"
+  }
+}
